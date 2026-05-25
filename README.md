@@ -1,4 +1,5 @@
 ## Hi there 👋
+## 🌱 I’m currently learning to get familiar with GITHUB & GIT.
 
 <!--
 **palshivam8675/palshivam8675** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
